@@ -2,8 +2,6 @@
 
 API lengkap untuk data wilayah administratif Indonesia, meliputi 38 provinsi, kota/kabupaten, kecamatan, dan desa/kelurahan.
 
-![Indonesia Regional API](https://api-regional-indonesia.vercel.app/api-preview.png)
-
 ## 🌟 Fitur Utama
 
 - Data lengkap 38 provinsi, 514 kota/kabupaten, 7.201 kecamatan, dan 83.436 desa/kelurahan
